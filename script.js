@@ -2,7 +2,6 @@
 // Pastikan URL dan KEY ini sesuai dengan dashboard Anda
 const SUPABASE_URL = 'https://your-project-id.supabase.co';
 const SUPABASE_KEY = 'YOUR_SUPABASE_PUBLISHABLE_KEY';
-
 // Kita pakai nama 'db' supaya tidak bentrok dengan library utamanya
 const db = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
