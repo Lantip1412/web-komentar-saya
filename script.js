@@ -1,6 +1,7 @@
 // --- 1. KONFIGURASI ---
+// Ganti dengan kredensial proyek Supabase milik Anda sendiri (jangan commit kunci privat/service_role ke repositori publik)
 const SUPABASE_URL = 'https://your-project-id.supabase.co';
-const SUPABASE_KEY = 'YOUR_SUPABASE_PUBLISHABLE_KEY'; // <-- PASTE KEY ANDA DI SINI
+const SUPABASE_KEY = 'YOUR_SUPABASE_PUBLISHABLE_KEY';
 const db = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const ROOM_NAME = "Room-Demo-Publik";
